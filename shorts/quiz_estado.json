@@ -1,5 +1,5 @@
 {
- "siguiente": 84,
+ "siguiente": 85,
  "publicadas": [
   "ley55:1",
   "ley41:1",
@@ -71,7 +71,8 @@
   "ley31:8",
   "ley44:8",
   "lo3_2018:8",
-  "ley16:8"
+  "ley16:8",
+  "lo3_2007:8"
  ],
- "ultimo_dia": "2026-12-04"
+ "ultimo_dia": "2026-12-05"
 }

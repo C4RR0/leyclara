@@ -1,5 +1,5 @@
 {
- "siguiente": 45,
+ "siguiente": 1,
  "publicados": [
   "ley-55-2003:0",
   "ley-41-2002:0",
@@ -45,7 +45,8 @@
   "constitucion-espanola:2",
   "ley-39-2015:2",
   "ley-40-2015:2",
-  "trebep:2"
+  "trebep:2",
+  "ley-55-2003:0"
  ],
- "ultimo_dia": "2026-12-06"
+ "ultimo_dia": "2026-12-07"
 }
